@@ -1,0 +1,6 @@
+Learning rate: 0.001193677363426901
+Number of layers: 2
+Layer 1 units: 320
+Layer 1 dropout: 0.2
+Layer 2 units: 320
+Layer 2 dropout: 0.2
